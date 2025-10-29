@@ -1,22 +1,29 @@
-import { useState } from "react"
-import Counter from "./Components/Counter"
-import CounterWithoutState from "./Components/CounterWIthoutState"
+
+import { BrowserRouter, Route, Routes } from 'react-router-dom';
+
+import HomePage from './Pages/HomePage/HomePage';
+import Header from './Components/Shared/Header/Header';
+import Random from './Components/Random';
+import Tabs from './Components/Tabs';
+export default function App() {
+
+  return (<>
+
+    {/* <BrowserRouter>
+
+      <Header />
+      <Routes>
+
+        <Route path='/' element={<HomePage />}></Route>
+        <Route path="/about" element={<h1>About Page</h1>}></Route>
+<Route path="/random" element={<Random />}></Route>
+      </Routes>
+
+    </BrowserRouter> */}
+
+    <Tabs/>
+
+  </>)
 
 
-
-
-function App() {
-
-  const [count, setCount] = useState(0)
-  return (
-
-    <>
-
-    {/* this is commented out to signify different components and difference between state and normal variable */}
-      {/* <Counter/> */}
-      {/* <CounterWithoutState/> */}
-    </>
-  )
 }
-
-export default App
