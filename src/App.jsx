@@ -5,8 +5,15 @@ import HomePage from './Pages/HomePage/HomePage';
 import Header from './Components/Shared/Header/Header';
 import Random from './Components/Random';
 import Tabs from './Components/Tabs';
+
+import { useState } from 'react';
 export default function App() {
 
+  let [count, setCount] = useState(0);
+  
+function handleClick(){
+setCount(2)
+}
   return (<>
 
     {/* <BrowserRouter>
@@ -18,10 +25,13 @@ export default function App() {
         <Route path="/about" element={<h1>About Page</h1>}></Route>
 <Route path="/random" element={<Random />}></Route>
       </Routes>
+      
 
     </BrowserRouter> */}
 
-    <Tabs/>
+    {/* <Tabs/> */}
+    <button onClick={handleClick}></button>
+    {count}
 
   </>)
 
